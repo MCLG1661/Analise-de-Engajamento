@@ -1,5 +1,4 @@
-// ANTES DE COMEÇAR: Limpar banco (opcional)
-MATCH (n) DETACH DELETE n;
+// Execute em um banco dedicado à demonstração.
 
 // 1. CRIAR ÍNDICES PARA PERFORMANCE
 CREATE INDEX user_id IF NOT EXISTS FOR (u:User) ON (u.userId);
@@ -47,7 +46,7 @@ MERGE (u)-[:USES_HASHTAG]->(h);
 LOAD CSV WITH HEADERS FROM 'file:///instagram_clean.csv' AS row
 MATCH (u:User {userId: row.User_ID})
 CREATE (p:Post {
-    postId: row.User_ID + '_' + row.Content_Type + '_' + apoc.text.random(5),
+    postId: row.User_ID + '_' + row.Content_Type + '_' + randomUUID(),
     type: row.Content_Type,
     avgLikes: toInteger(row.Avg_Likes),
     avgComments: toInteger(row.Avg_Comments),

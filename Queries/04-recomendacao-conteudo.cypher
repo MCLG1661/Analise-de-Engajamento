@@ -5,11 +5,12 @@ WHERE me <> similar
 OPTIONAL MATCH (me)-[:USES_HASHTAG]->(h:Hashtag)<-[:USES_HASHTAG]-(similar)
 WITH similar, 
      COUNT(DISTINCT c) AS categoriasComuns,
+     COLLECT(DISTINCT c.name) AS categorias,
      COUNT(DISTINCT h) AS hashtagsComuns,
      similar.followers AS relevancia
 RETURN similar.username AS Recomendacao,
        similar.fullName AS Nome,
-       similar.category AS Categoria,
+       categorias AS CategoriasEmComum,
        categoriasComuns,
        hashtagsComuns,
        relevancia
