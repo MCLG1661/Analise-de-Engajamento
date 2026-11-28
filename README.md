@@ -11,7 +11,7 @@
 ![DIO](https://img.shields.io/badge/DIO-Neo4j%20Bootcamp-5A0FC8)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
-## English overview
+## English Overview
 
 A social media analytics case using Python, Neo4j, and Cypher. It models user profiles, categories, locations, and hashtags to explore engagement and profile recommendations. Some social relationships are simulated for demonstration.
 
