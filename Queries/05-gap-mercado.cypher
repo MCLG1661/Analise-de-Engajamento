@@ -1,7 +1,7 @@
 // Encontrar categorias com poucos influenciadores mas alto engajamento
 MATCH (c:Category)<-[:POSTS_IN_CATEGORY]-(u:User)
 WITH c, 
-     COUNT(u) AS totalInfluenciadores,
+     COUNT(DISTINCT CASE WHEN u:Influencer THEN u END) AS totalInfluenciadores,
      AVG(u.engagementRate) AS mediaEngajamento,
      AVG(u.followers) AS mediaSeguidores
 WHERE totalInfluenciadores < 10 AND mediaEngajamento > 4.0

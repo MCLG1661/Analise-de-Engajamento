@@ -92,6 +92,7 @@ Usuário
    ├── CREATED_CONTENT ───> Post
    │
    └── FOLLOWS ───────────> Usuário
+```
 
 ## 🕸️ Modelo do Grafo
 
@@ -365,7 +366,6 @@ Assets/neo4j-visualização.css
 | **Cypher** | Modelagem e consultas ao grafo                        |
 | **Python** | Inspeção, limpeza e preparação dos dados              |
 | **Pandas** | Manipulação dos dados                                 |
-| **APOC**   | Recursos auxiliares utilizados na construção do grafo |
 | **Docker** | Opção de execução local do Neo4j                      |
 | **CSS**    | Customização visual                                   |
 | **Git**    | Versionamento                                         |
@@ -409,54 +409,18 @@ Analise-de-Engajamento/
 
 ## ▶️ Como Executar
 
-1. Obtenha o projeto
+1. Clone o repositório e instale o Pandas.
 
+```bash
 git clone https://github.com/MCLG1661/Analise-de-Engajamento.git
 cd Analise-de-Engajamento
+python -m pip install pandas
+```
 
-2. Prepare o ambiente Python
-
-Instale as dependências necessárias para preparação dos dados.
-
-Exemplo:
-
-pip install pandas numpy
-
-3. Prepare o dataset
-
-Coloque o arquivo utilizado pelo projeto no diretório de execução com o nome esperado:
-
-instagram_usage_lifestyle.csv
-
-Depois execute:
-
-python Scripts/preparacao-dataset.py
-
-Será criado:
-
-instagram_clean.csv
-
-4. Configure o Neo4j
-
-Utilize uma instância local ou ambiente compatível com Neo4j.
-
-O repositório inclui um roteiro auxiliar:
-
-Scripts/execucao-passo-a-passo.bash
-
-5. Carregue o grafo
-
-Execute o conteúdo de:
-
-Scripts/carga-neo4j.cypher
-
-6. Execute as análises
-
-As consultas analíticas estão disponíveis em:
-
-Queries/
-
-Cada arquivo aborda uma dimensão diferente do problema de Social Media Analytics.
+2. Coloque `instagram_usage_lifestyle.csv` na raiz do projeto. O CSV de origem não está incluído no repositório. Execute `python Scripts/preparacao-dataset.py` para gerar `instagram_clean.csv`.
+3. Use uma instância local Neo4j 5.26 dedicada à demonstração e disponibilize o CSV limpo no diretório de importação. Como alternativa, defina `NEO4J_DEMO_PASSWORD` no ambiente e execute `bash Scripts/execucao-passo-a-passo.bash`. Esse roteiro prepara o CSV e inicia um contêiner local.
+4. Execute as instruções de [carga](Scripts/carga-neo4j.cypher) no banco de demonstração. Faça uma carga por banco, pois os posts e as interações simuladas podem se multiplicar em uma nova execução.
+5. Execute as consultas de `Queries/`. A contagem de influenciadores na análise de oportunidades usa o rótulo `Influencer`. As médias de engajamento e seguidores abrangem todos os usuários da categoria.
 
 ## 💡 Competências Demonstradas
 

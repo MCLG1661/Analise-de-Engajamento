@@ -1,5 +1,4 @@
 import pandas as pd
-import numpy as np
 
 # Carregar o dataset
 df = pd.read_csv('instagram_usage_lifestyle.csv')
