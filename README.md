@@ -2,14 +2,14 @@
 
 *Análise de engajamento, influência e relacionamentos em mídias sociais com Neo4j, Cypher e Python.*
 
-![Neo4j](https://img.shields.io/badge/Neo4j-Graph%20Database-4581C3?logo=neo4j&logoColor=white)
-![Cypher](https://img.shields.io/badge/Cypher-Graph%20Query-018BFF)
-![Python](https://img.shields.io/badge/Python-Data%20Processing-3776AB?logo=python&logoColor=white)
-![Graph Analytics](https://img.shields.io/badge/Graph-Analytics-2E8B57)
-![Marketing Analytics](https://img.shields.io/badge/Marketing-Analytics-FF6F00)
-![Social Media](https://img.shields.io/badge/Social%20Media-Analytics-C13584)
-![DIO](https://img.shields.io/badge/DIO-Neo4j%20Bootcamp-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Neo4j](docs/badges/badge-0b34a2b09a13642d70d7.svg)
+![Cypher](docs/badges/badge-da23a038e8cf343e2904.svg)
+![Python](docs/badges/badge-e1f42d1a7c29c24ba7bf.svg)
+![Graph Analytics](docs/badges/badge-acd980e0d8b5ff4f420f.svg)
+![Marketing Analytics](docs/badges/badge-387c9056cc2008433a49.svg)
+![Social Media](docs/badges/badge-68f14ccda3ee6a9d3fde.svg)
+![DIO](docs/badges/badge-edecbea5c276617a6324.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg)
 
 ## English Overview
 
